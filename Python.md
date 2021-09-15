@@ -1,2 +1,2 @@
-### Syntax and Semantics
+## Syntax and Semantics
 New python page
