@@ -1,1 +1,1 @@
-Welcome to the Sobo's Wiki journal
+# Welcome to the Sobo's Wiki journal
