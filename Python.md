@@ -12,6 +12,7 @@ A- addition
 S- subtraction
 
 For commenting use '#'. From the book I learned how to call functions.
+From w2schools.com, I learned how to create a class, an object and how to use the __init__ function and how to initialize methods. Inheritance inpython  is very similar to inheritance in java. From w2schools.com 
 
 
 #### TO-DO
