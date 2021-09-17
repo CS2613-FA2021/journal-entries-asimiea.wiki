@@ -1,8 +1,6 @@
 ## Syntax and Semantics
 #### Introduction
-This is my first journal entry. This is the first time I have had to learn a programming language at my own pace without any defined structure. I am really excited for this class but I am also scared/nervous as it is my first experience with this learning experience. I use GitHub to log my projects and I am surprised the journal entries do not count as commits on the graph.
-
-#### Week 1
+This is my first journal entry. This is the first time I have had to learn a programming language at my own pace without any defined structure. I am really excited for this class but I am also scared/nervous as it is my first experience with this learning experience. I use GitHub to log my projects and I am surprised the journal entries do not count as commits on the graph.<br />#### Week 1
 I started reading the textbook(think python 2). I ran my first python program "Hello, World". Unlike java, in python after each line there is no need to add ';'but lines must be separated either by a new line or if they are on the same line by a ';'. There are certainly similarities like the 'types'. I also noticed python seems more relaxed when it comes to structure for instance it is acceptable to print '40++4' but in java that's an error. Also if you try to concatenate a string and an int you get an error in python. Important to remember the acronym PEMDAS for the order of operations.
 P- parentheses
 E- exponential
