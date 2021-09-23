@@ -43,6 +43,8 @@ class class(school):
 ```
 Here the parent class is 'school' and the child class is 'class'. The 'class' method can inherit methods from the school class like 'printName' & 'printId' 
 
-
+## DATA STRUCTURES AND LIBRARIES
+## SUPPORTED PARADIGMS
+## UNDER-THE-HOOD
 #### TO-DO
  Start the assignment.
