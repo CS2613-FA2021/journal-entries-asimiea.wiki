@@ -67,7 +67,7 @@ Python supports four main programming paradigms: imperative, functional, procedu
 sample = ['s','o','b','o','m','a','t','e']
 empty = ''
 for i in sample:
-        sample = sample + i
+        empty = sample + i
         print(empty)
 ```
 This prints<br />
