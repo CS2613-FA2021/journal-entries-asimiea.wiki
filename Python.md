@@ -56,7 +56,7 @@ Inheritance in python  is very similar to inheritance in java.
 class class(school):
 
 ```
-Here the parent class is 'school' and the child class is 'class'. The 'class' method can inherit methods from the school class like 'printName' & 'printId'
+Here the parent class is 'school' and the child class is 'class'. The 'class' method can inherit methods from the school class like 'printName' & 'printId'<br />
 __Loops__
 
 ## DATA STRUCTURES AND LIBRARIES
