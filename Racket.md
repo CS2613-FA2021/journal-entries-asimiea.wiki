@@ -123,25 +123,31 @@ s ; (style "red" 42 'bold)
 ````
 ## Supported Paradigms
 
-Racket is mainly a functional programming language but Racket supports imperative and object oriented programming too.
-
 Functional programming
 Racket is part of a group of languages known as functional programming languages, which also includes Scheme, Common Lisp, and Haskell. Functional programming is a programming approach in which functions take specific data as input, process it, and return a result. In functional programming, programmers avoid muta­tion and reliance on state, both of which are typical in other languages.
 Each function's behaviour is contained in the absence of state and mutation. As a result, it's easier to prove things about that behaviour, whether through study (if you're a computer scientist) or testing (if you're a programmer).
 However, there are situations when the functional-programming technique isn't appropriate, particularly when dealing with functions that are employed for their side effects, such as println. In Racket, the rule of thumb is to use functional programming where possible and to deviate from it when necessary.
 
+Functional Reactive Programming
+Functional reactive programming (FRP) is a programming paradigm that uses the building blocks of functional programming to create reactive programming. FRP can been used to develop GUIs, robots, games with the goal of explicitly modelling time to simplify these challenges.
+
 Object Oriented Programming
  Racket supports object oriented programming because it has classes where functions and variables can be defined. Racket supports inheritance as well which means that child classes can inherit functions from parent classes.
 
+Language Oriented Programming
+Aka LOP, is the concept of solving a programming problem by inventing a new programming language and then developing a program using it. Invented languages are often called DSLs, Domain Specific Language.
+
 
 ## Under the hood
- 
+__#LANG__
+This specifies what language a racket source code should be interpreted in. It is always the first line of the code and there can be only one in each file.<br />
 
-#LANG
-This specifies what language a racket source code should be interpreted in. It is always the first line of the code and there can be only one in each file.
+Racket is a scripting language which means that it is interpreted at the runtime. An added advantage of interpreted languages is that they are easy to test and debug. The biggest disadvantage of scripting languages is that they are slower than other languages like C++, java etc. Racket is used as a scripting language by many video game companies during game development.<br />
 
-Racket is a scripting language which means that it is interpreted at the runtime. An added advantage of interpreted languages is that they are easy to test and debug. The biggest disadvantage of scripting languages is that they are slower than other languages like C++, java etc. Racket is used as a scripting language by many video game companies during game development
+Racket uses malloc and allocation functions that are provided by a garbage collector. Racket CGC uses a conservative garbage Collector that recognizes pointers at the beginning of allocated objects. Racket 3m uses a precise garbage collector that moves objects during collection.<br />
 
-Racket uses malloc and allocation functions that are provided by a garbage collector. Racket CGC uses a conservative garbage Collector that recognizes pointers at the beginning of allocated objects. Racket 3m uses a precise garbage collector that moves objects during collection.
+__DrRacket__ (previously DrScheme) is praised for its simplicity and appeal to newbie programmers in introductory computer science courses that teach Scheme or Racket. The IDE was created for use with the TeachScheme! project (now ProgramByDesign), a Northeastern University and a number of linked universities outreach effort aimed at recruiting high school students to college-level computer science courses. The editor has syntax and run-time error highlighting, parenthesis matching, a debugger, and an algebraic stepper. Support for several "language levels" is one of its student-friendly characteristics (Beginning Student, Intermediate Student and so on).
 
-
+__References__<br />
+www.beautifulracket.com
+www.wikipedia.com
